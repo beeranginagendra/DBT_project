@@ -1,0 +1,55 @@
+[0m22:24:52.888145 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000189EAF31E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000189E83A25D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000189E82A7320>]}
+
+
+============================== 22:24:52.938276 | d43889a3-3e86-4247-ac09-dd75ac5cb938 ==============================
+[0m22:24:52.938276 [info ] [MainThread]: Running with dbt=1.10.11
+[0m22:24:52.938276 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt init', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'printer_width': '80', 'indirect_selection': 'eager', 'log_path': 'logs', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': 'C:\\Users\\nagen\\.dbt'}
+[0m22:25:13.419361 [debug] [MainThread]: Starter project path: C:\Users\nagen\OneDrive\Desktop\DBT\DBT_project\.venv\Lib\site-packages\dbt\include\starter_project
+[0m22:25:13.444322 [info ] [MainThread]: 
+Your new dbt project "dbt_demo_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:25:13.444322 [info ] [MainThread]: Setting up your profile.
+[0m22:25:19.256040 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m22:25:19.256040 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m22:25:19.256040 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m22:29:21.499590 [info ] [MainThread]: Profile dbt_demo_project written to C:\Users\nagen\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m22:29:21.508124 [debug] [MainThread]: Command `dbt init` succeeded at 22:29:21.508124 after 268.97 seconds
+[0m22:29:21.508905 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000189E4EEF740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000189FF8AB680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000189FFDF0530>]}
+[0m22:29:21.508905 [debug] [MainThread]: Flushing usage events
+[0m22:29:23.099907 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:29:54.442107 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023C942ED4F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023C93C5EC00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023C93C5DA90>]}
+
+
+============================== 22:29:54.445647 | d6f46aa0-99de-41b8-9ad8-e3f26f3f5018 ==============================
+[0m22:29:54.445647 [info ] [MainThread]: Running with dbt=1.10.11
+[0m22:29:54.445647 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt debug', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'use_experimental_parser': 'False', 'log_path': 'logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\nagen\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m22:29:54.466192 [info ] [MainThread]: dbt version: 1.10.11
+[0m22:29:54.466192 [info ] [MainThread]: python version: 3.12.4
+[0m22:29:54.466192 [info ] [MainThread]: python path: C:\Users\nagen\OneDrive\Desktop\DBT\DBT_project\.venv\Scripts\python.exe
+[0m22:29:54.466192 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m22:29:55.074237 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m22:29:55.075318 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m22:29:55.075318 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m22:29:55.536148 [info ] [MainThread]: Using profiles dir at C:\Users\nagen\.dbt
+[0m22:29:55.537146 [info ] [MainThread]: Using profiles.yml file at C:\Users\nagen\.dbt\profiles.yml
+[0m22:29:55.537146 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\nagen\OneDrive\Desktop\DBT\DBT_project\dbt_project.yml
+[0m22:29:55.538147 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m22:29:55.538147 [debug] [MainThread]: Command `dbt debug` failed at 22:29:55.538147 after 1.44 seconds
+[0m22:29:55.539251 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023C945747A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023C97638410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023CAFC838F0>]}
+[0m22:29:55.539251 [debug] [MainThread]: Flushing usage events
+[0m22:29:57.102951 [debug] [MainThread]: An error was encountered while trying to flush usage events

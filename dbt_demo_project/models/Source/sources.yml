@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: input # this is the source_name
+    database: dbt_project
+    schema : raw_data
+
+    tables:
+      - name: fact_sales # this is the table_name
+      - name: fact_returns
+      - name : dim_date
+      - name : dim_product
+      - name : dim_customer
+      - name : dim_store
+

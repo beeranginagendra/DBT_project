@@ -34,3 +34,15 @@ models:
     # Config indicated by + and applies to all files under models/example/
     Bronze:
       +materialized: table
+      schema: Bronze
+
+    Silver:
+      +materialized: table
+      schema: Silver
+
+    Gold:
+      +materialized: table
+      schema: Gold
+seeds:
+  dbt_demo_project:
+    +schema: Bronze

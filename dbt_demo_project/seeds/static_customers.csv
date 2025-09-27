@@ -1,0 +1,6 @@
+Customer_ID,First_Name,Last_Name,Email,City,Country
+101,Alice,Smith,alice.smith@email.com,New York,USA
+102,Bob,Johnson,bob.johnson@email.com,London,UK
+103,Charlie,Williams,charlie.w@email.com,Tokyo,Japan
+104,Diana,Brown,diana.b@email.com,Sydney,Australia
+105,Ethan,Jones,ethan.jones@email.com,Berlin,Germany

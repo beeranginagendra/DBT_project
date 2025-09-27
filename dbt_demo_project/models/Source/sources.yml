@@ -2,7 +2,7 @@ version: 2
 
 sources:
   - name: input # this is the source_name
-    database: dbt_project
+    database: '{{target.catalog}}'
     schema : raw_data
 
     tables:

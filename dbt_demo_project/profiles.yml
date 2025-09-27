@@ -1,0 +1,19 @@
+dbt_demo_project:
+  outputs:
+    dev:
+      catalog: dbt_project
+      host: https://dbc-0c561e9c-ff5b.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/d399c8efaa9b0046
+      schema: raw_data
+      threads: 1
+      token: dapi4b0ea0cc3bff4a13d1662c2262fa3731
+      type: databricks
+    prod:
+      catalog: dbt_project_prod
+      host: https://dbc-0c561e9c-ff5b.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/d399c8efaa9b0046
+      schema: raw_data
+      threads: 1
+      token: dapi4b0ea0cc3bff4a13d1662c2262fa3731
+      type: databricks
+  target: dev

@@ -6,7 +6,7 @@ dbt_demo_project:
       http_path: /sql/1.0/warehouses/d399c8efaa9b0046
       schema: raw_data
       threads: 1
-      token: dapi4b0ea0cc3bff4a13d1662c2262fa3731
+      token: your databricks token
       type: databricks
     prod:
       catalog: dbt_project_prod
@@ -14,6 +14,6 @@ dbt_demo_project:
       http_path: /sql/1.0/warehouses/d399c8efaa9b0046
       schema: raw_data
       threads: 1
-      token: dapi4b0ea0cc3bff4a13d1662c2262fa3731
+      token: your databricks token
       type: databricks
   target: dev
